@@ -1,0 +1,17 @@
+/* Style khusus halaman Gallery (pages/gallery.html) */
+/* Gunakan prefix .gallery- agar tidak bentrok dengan halaman lain */
+.gallery-grid {
+  display: grid;
+  gap: var(--space-sm);
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.gallery-item {
+  min-height: 180px;
+  display: grid;
+  place-items: center;
+  background-color: var(--color-surface);
+  border: 1px dashed var(--color-border);
+  border-radius: var(--radius-md);
+  color: var(--color-text-muted);
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery — Project Web</title>
+
+  <link rel="stylesheet" href="../css/base/reset.css" />
+  <link rel="stylesheet" href="../css/base/variables.css" />
+  <link rel="stylesheet" href="../css/base/global.css" />
+  <link rel="stylesheet" href="../css/components/navbar.css" />
+  <link rel="stylesheet" href="../css/components/footer.css" />
+  <link rel="stylesheet" href="../css/components/button.css" />
+  <link rel="stylesheet" href="../css/pages/gallery.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Navigasi utama">
+      <a class="navbar-brand" href="../index.html">ProjectWeb</a>
+      <button class="navbar-toggle" type="button" data-navbar-toggle aria-expanded="false" aria-label="Buka menu">
+        Menu
+      </button>
+      <ul class="navbar-menu" data-navbar-menu>
+        <li><a class="navbar-link" href="../index.html">Home</a></li>
+        <li><a class="navbar-link" href="about.html">About</a></li>
+        <li><a class="navbar-link" href="catalog.html">Catalog</a></li>
+        <li><a class="navbar-link is-active" href="gallery.html">Gallery</a></li>
+        <li><a class="navbar-link" href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h1 class="section-title">Gallery</h1>
+        <p class="section-subtitle">Halaman ini dikelola oleh Anggota 4.</p>
+        <div class="gallery-grid">
+          <div class="gallery-item">Gambar 1</div>
+          <div class="gallery-item">Gambar 2</div>
+          <div class="gallery-item">Gambar 3</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>&copy; <span id="footer-year"></span> ProjectWeb Tim.</p>
+      <p>Dibuat dengan HTML, CSS &amp; JS</p>
+    </div>
+  </footer>
+
+  <script defer src="../js/core/utils.js"></script>
+  <script defer src="../js/components/navbar.js"></script>
+  <script defer src="../js/core/main.js"></script>
+  <script defer src="../js/pages/gallery.js"></script>
+</body>
+</html>

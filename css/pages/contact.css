@@ -1,0 +1,19 @@
+/* Style khusus halaman Contact (pages/contact.html) */
+/* Gunakan prefix .contact- agar tidak bentrok dengan halaman lain */
+.contact-form {
+  max-width: 560px;
+  display: grid;
+  gap: var(--space-sm);
+}
+
+.contact-field {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.contact-input {
+  width: 100%;
+  padding: 0.65rem 0.75rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+}

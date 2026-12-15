@@ -1,0 +1,15 @@
+.site-footer {
+  background-color: var(--color-secondary);
+  color: #cbd5e1;
+  padding-block: var(--space-lg);
+  margin-top: auto;
+}
+
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-sm);
+  font-size: var(--font-size-sm);
+}
