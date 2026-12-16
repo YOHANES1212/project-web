@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Gallery — Project Web</title>
+  <title>Projects — Student Portfolio</title>
 
   <link rel="stylesheet" href="../css/base/reset.css" />
   <link rel="stylesheet" href="../css/base/variables.css" />
@@ -15,30 +15,124 @@
 </head>
 <body>
   <header class="site-header">
-    <nav class="navbar container" aria-label="Navigasi utama">
-      <a class="navbar-brand" href="../index.html">ProjectWeb</a>
-      <button class="navbar-toggle" type="button" data-navbar-toggle aria-expanded="false" aria-label="Buka menu">
-        Menu
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="navbar-brand" href="../index.html"><span>Portfolio</span><i>.</i></a>
+      <button class="navbar-toggle" type="button" data-navbar-toggle aria-expanded="false" aria-label="Open menu">
+        <span></span><span></span>
       </button>
       <ul class="navbar-menu" data-navbar-menu>
         <li><a class="navbar-link" href="../index.html">Home</a></li>
-        <li><a class="navbar-link" href="about.html">About</a></li>
-        <li><a class="navbar-link" href="catalog.html">Catalog</a></li>
-        <li><a class="navbar-link is-active" href="gallery.html">Gallery</a></li>
+        <li><a class="navbar-link" href="about.html">Students</a></li>
         <li><a class="navbar-link" href="contact.html">Contact</a></li>
       </ul>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Enable dark mode">
+        <span data-theme-icon>☾</span>
+      </button>
     </nav>
   </header>
 
   <main>
-    <section class="section">
+    <section class="section gallery-page">
       <div class="container">
-        <h1 class="section-title">Gallery</h1>
-        <p class="section-subtitle">Halaman ini dikelola oleh Anggota 4.</p>
+        <div class="gallery-heading">
+          <div>
+            <p class="eyebrow"><span></span> Selected work</p>
+            <h1 class="section-title">Our featured projects.</h1>
+          </div>
+          <div class="gallery-filters" role="group" aria-label="Filter projects">
+            <button class="filter-btn is-active" type="button" data-filter="all">All</button>
+            <button class="filter-btn" type="button" data-filter="branding">Branding</button>
+            <button class="filter-btn" type="button" data-filter="website">Website</button>
+            <button class="filter-btn" type="button" data-filter="illustration">Illustration</button>
+          </div>
+        </div>
+
         <div class="gallery-grid">
-          <div class="gallery-item">Gambar 1</div>
-          <div class="gallery-item">Gambar 2</div>
-          <div class="gallery-item">Gambar 3</div>
+          <article class="project-card project-orange" data-category="branding">
+            <div class="project-cover">
+              <div class="project-shape shape-a"></div>
+              <div class="project-shape shape-b"></div>
+              <span>Aurora</span>
+            </div>
+            <div class="project-info">
+              <div>
+                <p>Branding · 2025</p>
+                <h2>Aurora Lifestyle</h2>
+              </div>
+              <span>↗</span>
+            </div>
+          </article>
+          <article class="project-card project-blue" data-category="website">
+            <div class="project-cover">
+              <div class="browser-window">
+                <i></i><i></i><i></i><b>NOVA</b>
+              </div>
+            </div>
+            <div class="project-info">
+              <div>
+                <p>Website · 2025</p>
+                <h2>NOVA Finance</h2>
+              </div>
+              <span>↗</span>
+            </div>
+          </article>
+          <article class="project-card project-green" data-category="illustration">
+            <div class="project-cover">
+              <div class="character">◉</div>
+              <div class="leaf leaf-a"></div>
+              <div class="leaf leaf-b"></div>
+              <span>Greenly</span>
+            </div>
+            <div class="project-info">
+              <div>
+                <p>Illustration · 2024</p>
+                <h2>Greenly Campaign</h2>
+              </div>
+              <span>↗</span>
+            </div>
+          </article>
+          <article class="project-card project-pink" data-category="branding">
+            <div class="project-cover">
+              <strong>mōmi</strong>
+              <div class="momi-circle"></div>
+            </div>
+            <div class="project-info">
+              <div>
+                <p>Branding · 2024</p>
+                <h2>Momi Skincare</h2>
+              </div>
+              <span>↗</span>
+            </div>
+          </article>
+          <article class="project-card project-yellow" data-category="website">
+            <div class="project-cover">
+              <div class="mobile-mock">
+                <span>Daily</span>
+                <b>9:41</b>
+                <i></i>
+              </div>
+            </div>
+            <div class="project-info">
+              <div>
+                <p>Website · 2025</p>
+                <h2>Daily Journal</h2>
+              </div>
+              <span>↗</span>
+            </div>
+          </article>
+          <article class="project-card project-purple" data-category="illustration">
+            <div class="project-cover">
+              <div class="poster-sun"></div>
+              <strong>EDU / 24</strong>
+            </div>
+            <div class="project-info">
+              <div>
+                <p>Illustration · 2024</p>
+                <h2>Edu Fest 2024</h2>
+              </div>
+              <span>↗</span>
+            </div>
+          </article>
         </div>
       </div>
     </section>
@@ -46,8 +140,9 @@
 
   <footer class="site-footer">
     <div class="container footer-content">
-      <p>&copy; <span id="footer-year"></span> ProjectWeb Tim.</p>
-      <p>Dibuat dengan HTML, CSS &amp; JS</p>
+      <a class="footer-brand" href="../index.html">Portfolio<i>.</i></a>
+      <p>Five students, one creative journey.</p>
+      <p>&copy; <span id="footer-year"></span> Student Portfolio</p>
     </div>
   </footer>
 

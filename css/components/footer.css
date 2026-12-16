@@ -1,15 +1,25 @@
 .site-footer {
-  background-color: var(--color-secondary);
-  color: #cbd5e1;
-  padding-block: var(--space-lg);
+  background: #171717;
+  color: #d9dad4;
+  padding-block: 2.25rem;
   margin-top: auto;
 }
 
 .footer-content {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: 1fr auto auto;
   align-items: center;
-  gap: var(--space-sm);
-  font-size: var(--font-size-sm);
+  gap: 2rem;
+  font-size: 0.82rem;
+}
+
+.site-footer .footer-brand {
+  color: #fff;
+}
+
+@media (max-width: 640px) {
+  .footer-content {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
 }

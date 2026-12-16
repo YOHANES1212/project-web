@@ -1,10 +1,9 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>About — Project Web</title>
-
+  <title>Students — Student Portfolio</title>
   <link rel="stylesheet" href="../css/base/reset.css" />
   <link rel="stylesheet" href="../css/base/variables.css" />
   <link rel="stylesheet" href="../css/base/global.css" />
@@ -15,50 +14,41 @@
 </head>
 <body>
   <header class="site-header">
-    <nav class="navbar container" aria-label="Navigasi utama">
-      <a class="navbar-brand" href="../index.html">ProjectWeb</a>
-      <button class="navbar-toggle" type="button" data-navbar-toggle aria-expanded="false" aria-label="Buka menu">
-        Menu
-      </button>
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="navbar-brand" href="../index.html"><span>Portfolio</span><i>.</i></a>
+      <button class="navbar-toggle" type="button" data-navbar-toggle aria-expanded="false" aria-label="Open menu"><span></span><span></span></button>
       <ul class="navbar-menu" data-navbar-menu>
         <li><a class="navbar-link" href="../index.html">Home</a></li>
-        <li><a class="navbar-link is-active" href="about.html">About</a></li>
-        <li><a class="navbar-link" href="catalog.html">Catalog</a></li>
-        <li><a class="navbar-link" href="gallery.html">Gallery</a></li>
+        <li><a class="navbar-link is-active" href="about.html">Students</a></li>
         <li><a class="navbar-link" href="contact.html">Contact</a></li>
       </ul>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Enable dark mode"><span data-theme-icon>☾</span></button>
     </nav>
   </header>
 
   <main>
-    <section class="section">
+    <section class="section about-page">
       <div class="container">
-        <h1 class="section-title">Tentang Kami</h1>
-        <p class="section-subtitle">Halaman ini dikelola oleh Anggota 2.</p>
+        <div class="about-intro">
+          <p class="eyebrow"><span></span> About us</p>
+          <h1 class="section-title">Five students,<br />many different perspectives.</h1>
+          <p>We are a group of students sharing our learning journey, personal projects, interests, and creative work.</p>
+        </div>
+
         <div class="about-grid">
-          <article class="about-card">
-            <h2>Visi</h2>
-            <p>Isi deskripsi visi proyek atau tim kalian di sini.</p>
-          </article>
-          <article class="about-card">
-            <h2>Misi</h2>
-            <p>Isi poin misi proyek atau profil anggota tim di sini.</p>
-          </article>
+          <a class="about-member member-orange" href="portfolio.html?member=ades"><div class="about-avatar">A</div><div><span>01</span><h2>Ades</h2><p>Student</p></div><b>↗</b></a>
+          <a class="about-member member-blue" href="portfolio.html?member=michael"><div class="about-avatar">M</div><div><span>02</span><h2>Michael</h2><p>Student</p></div><b>↗</b></a>
+          <a class="about-member member-green" href="portfolio.html?member=roby"><div class="about-avatar">R</div><div><span>03</span><h2>Roby</h2><p>Student</p></div><b>↗</b></a>
+          <a class="about-member member-pink" href="portfolio.html?member=yohanes"><div class="about-avatar">Y</div><div><span>04</span><h2>Yohanes</h2><p>Student</p></div><b>↗</b></a>
+          <a class="about-member member-yellow" href="portfolio.html?member=dilan"><div class="about-avatar">D</div><div><span>05</span><h2>Dilan</h2><p>Student</p></div><b>↗</b></a>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-content">
-      <p>&copy; <span id="footer-year"></span> ProjectWeb Tim.</p>
-      <p>Dibuat dengan HTML, CSS &amp; JS</p>
-    </div>
-  </footer>
-
+  <footer class="site-footer"><div class="container footer-content"><a class="footer-brand" href="../index.html">Portfolio<i>.</i></a><p>Five students, one creative journey.</p><p>&copy; <span id="footer-year"></span> Student Portfolio</p></div></footer>
   <script defer src="../js/core/utils.js"></script>
   <script defer src="../js/components/navbar.js"></script>
   <script defer src="../js/core/main.js"></script>
-  <script defer src="../js/pages/about.js"></script>
 </body>
 </html>

@@ -1,9 +1,24 @@
 /* Style khusus halaman About (pages/about.html) */
 /* Gunakan prefix .about- agar tidak bentrok dengan halaman lain */
+.about-intro {
+  max-width: 780px;
+  margin-bottom: 3rem;
+}
+
+.about-intro .section-title {
+  font-size: clamp(3rem, 6vw, 5.5rem);
+}
+
+.about-intro>p:last-child {
+  max-width: 590px;
+  color: var(--color-text-muted);
+  line-height: 1.8;
+}
+
 .about-grid {
   display: grid;
-  gap: var(--space-md);
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1rem;
 }
 
 .about-card {
@@ -11,4 +26,93 @@
   background-color: var(--color-surface);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
+}
+
+.about-member {
+  min-height: 360px;
+  border-radius: var(--radius-md);
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: #171717;
+  position: relative;
+  transition: transform 0.25s ease;
+}
+
+.about-member:hover {
+  transform: translateY(-8px);
+}
+
+.member-orange {
+  background: #ff9d73;
+}
+
+.member-blue {
+  background: #9bb4e8;
+}
+
+.member-green {
+  background: #a9cf91;
+}
+
+.member-pink {
+  background: #eaa4b8;
+}
+
+.member-yellow {
+  background: #e6c86e;
+}
+
+.about-avatar {
+  width: 82px;
+  height: 82px;
+  border-radius: 50%;
+  background: #f4f1e8;
+  display: grid;
+  place-items: center;
+  font-weight: 850;
+  font-size: 1.1rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.about-member div:nth-child(2) span {
+  font-size: 0.72rem;
+}
+
+.about-member h2 {
+  font-size: 1.25rem;
+  margin: 0.35rem 0;
+}
+
+.about-member p {
+  font-size: 0.82rem;
+}
+
+.about-member>b {
+  position: absolute;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid rgba(23, 23, 23, 0.25);
+  display: grid;
+  place-items: center;
+}
+
+@media (max-width: 980px) {
+  .about-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .about-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about-member {
+    min-height: 300px;
+  }
 }

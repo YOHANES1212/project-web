@@ -1,14 +1,103 @@
 /* Style khusus halaman Catalog (pages/catalog.html) */
 /* Gunakan prefix .catalog- agar tidak bentrok dengan halaman lain */
+.catalog-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.catalog-heading .section-title {
+  font-size: clamp(3rem, 6vw, 5.5rem);
+}
+
+.catalog-heading>p {
+  max-width: 390px;
+  color: var(--color-text-muted);
+  line-height: 1.7;
+  margin-bottom: .5rem;
+}
+
 .catalog-grid {
   display: grid;
-  gap: var(--space-md);
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
 }
 
 .catalog-card {
-  padding: var(--space-md);
+  min-height: 430px;
+  padding: 1.5rem;
   border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
-  box-shadow: var(--shadow-sm);
+  background: var(--color-surface);
+  display: flex;
+  flex-direction: column;
+}
+
+.catalog-number {
+  font-size: .75rem;
+  color: var(--color-text-muted);
+}
+
+.catalog-icon {
+  width: 78px;
+  height: 78px;
+  border-radius: 50%;
+  background: #ffb84d;
+  color: #171717;
+  display: grid;
+  place-items: center;
+  margin: 3.5rem 0 2rem;
+  font-size: 1.5rem;
+}
+
+.catalog-card:nth-child(2) .catalog-icon {
+  background: #9bb4e8;
+}
+
+.catalog-card:nth-child(3) .catalog-icon {
+  background: #a9cf91;
+}
+
+.catalog-card h2 {
+  font-size: 1.5rem;
+  margin-bottom: .65rem;
+}
+
+.catalog-card>p {
+  color: var(--color-text-muted);
+  line-height: 1.7;
+}
+
+.catalog-card ul {
+  margin-top: auto;
+  border-top: 1px solid var(--color-border);
+  padding-top: 1rem;
+}
+
+.catalog-card li {
+  font-size: .82rem;
+  margin: .25rem 0;
+}
+
+.catalog-card li::before {
+  content: '—';
+  margin-right: .5rem;
+  color: var(--color-primary);
+}
+
+@media (max-width: 800px) {
+  .catalog-heading {
+    align-items: start;
+    flex-direction: column;
+  }
+
+  .catalog-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .catalog-card {
+    min-height: 360px;
+  }
 }

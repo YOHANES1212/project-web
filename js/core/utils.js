@@ -1,4 +1,4 @@
-/* Fungsi utilitas bersama yang bisa dipakai oleh semua anggota tim */
+/* Shared utility functions for all pages */
 window.AppUtils = {
   qs(selector, scope = document) {
     return scope.querySelector(selector);

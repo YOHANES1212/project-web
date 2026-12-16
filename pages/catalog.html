@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Catalog — Project Web</title>
+  <title>Skills — Student Portfolio</title>
 
   <link rel="stylesheet" href="../css/base/reset.css" />
   <link rel="stylesheet" href="../css/base/variables.css" />
@@ -15,38 +15,65 @@
 </head>
 <body>
   <header class="site-header">
-    <nav class="navbar container" aria-label="Navigasi utama">
-      <a class="navbar-brand" href="../index.html">ProjectWeb</a>
-      <button class="navbar-toggle" type="button" data-navbar-toggle aria-expanded="false" aria-label="Buka menu">
-        Menu
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="navbar-brand" href="../index.html"><span>Portfolio</span><i>.</i></a>
+      <button class="navbar-toggle" type="button" data-navbar-toggle aria-expanded="false" aria-label="Open menu">
+        <span></span><span></span>
       </button>
       <ul class="navbar-menu" data-navbar-menu>
         <li><a class="navbar-link" href="../index.html">Home</a></li>
-        <li><a class="navbar-link" href="about.html">About</a></li>
-        <li><a class="navbar-link is-active" href="catalog.html">Catalog</a></li>
-        <li><a class="navbar-link" href="gallery.html">Gallery</a></li>
+        <li><a class="navbar-link" href="about.html">Students</a></li>
         <li><a class="navbar-link" href="contact.html">Contact</a></li>
       </ul>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Enable dark mode">
+        <span data-theme-icon>☾</span>
+      </button>
     </nav>
   </header>
 
   <main>
-    <section class="section">
+    <section class="section catalog-page">
       <div class="container">
-        <h1 class="section-title">Catalog</h1>
-        <p class="section-subtitle">Halaman ini dikelola oleh Anggota 3.</p>
+        <div class="catalog-heading">
+          <div>
+            <p class="eyebrow"><span></span> Our skills</p>
+            <h1 class="section-title">What we learn<br />and create.</h1>
+          </div>
+          <p>Our combined skills cover design, development, research, and visual storytelling.</p>
+        </div>
         <div class="catalog-grid">
           <article class="catalog-card">
-            <h2>Item 1</h2>
-            <p>Deskripsi singkat item atau layanan.</p>
+            <span class="catalog-number">01</span>
+            <div class="catalog-icon">✦</div>
+            <h2>Design</h2>
+            <p>Creating clear visual concepts and usable digital experiences.</p>
+            <ul>
+              <li>UI & visual design</li>
+              <li>Wireframing</li>
+              <li>Creative direction</li>
+            </ul>
           </article>
           <article class="catalog-card">
-            <h2>Item 2</h2>
-            <p>Deskripsi singkat item atau layanan.</p>
+            <span class="catalog-number">02</span>
+            <div class="catalog-icon">&lt;/&gt;</div>
+            <h2>Development</h2>
+            <p>Building responsive interfaces and functional web projects.</p>
+            <ul>
+              <li>HTML & CSS</li>
+              <li>JavaScript</li>
+              <li>Responsive layouts</li>
+            </ul>
           </article>
           <article class="catalog-card">
-            <h2>Item 3</h2>
-            <p>Deskripsi singkat item atau layanan.</p>
+            <span class="catalog-number">03</span>
+            <div class="catalog-icon">◫</div>
+            <h2>Communication</h2>
+            <p>Presenting ideas, collaborating, and documenting the learning process.</p>
+            <ul>
+              <li>Presentation</li>
+              <li>Teamwork</li>
+              <li>Research</li>
+            </ul>
           </article>
         </div>
       </div>
@@ -55,14 +82,14 @@
 
   <footer class="site-footer">
     <div class="container footer-content">
-      <p>&copy; <span id="footer-year"></span> ProjectWeb Tim.</p>
-      <p>Dibuat dengan HTML, CSS &amp; JS</p>
+      <a class="footer-brand" href="../index.html">Portfolio<i>.</i></a>
+      <p>Five students, one creative journey.</p>
+      <p>&copy; <span id="footer-year"></span> Student Portfolio</p>
     </div>
   </footer>
 
   <script defer src="../js/core/utils.js"></script>
   <script defer src="../js/components/navbar.js"></script>
   <script defer src="../js/core/main.js"></script>
-  <script defer src="../js/pages/catalog.js"></script>
 </body>
 </html>

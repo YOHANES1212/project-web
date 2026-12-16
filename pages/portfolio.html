@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Portfolio</title>
+  <link rel="stylesheet" href="../css/base/reset.css" />
+  <link rel="stylesheet" href="../css/base/variables.css" />
+  <link rel="stylesheet" href="../css/base/global.css" />
+  <link rel="stylesheet" href="../css/components/navbar.css" />
+  <link rel="stylesheet" href="../css/components/footer.css" />
+  <link rel="stylesheet" href="../css/components/button.css" />
+  <link rel="stylesheet" href="../css/pages/portfolio.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="navbar-brand" href="../index.html"><span>Portfolio</span><i>.</i></a>
+      <button class="navbar-toggle" type="button" data-navbar-toggle aria-expanded="false" aria-label="Open menu"><span></span><span></span></button>
+      <ul class="navbar-menu" data-navbar-menu>
+        <li><a class="navbar-link" href="../index.html">Home</a></li>
+        <li><a class="navbar-link is-active" href="about.html">Students</a></li>
+        <li><a class="navbar-link" href="contact.html">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Enable dark mode"><span data-theme-icon>☾</span></button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="portfolio-hero">
+      <div class="container portfolio-hero-grid">
+        <div class="portfolio-copy">
+          <a class="back-link" href="about.html">← Back to students</a>
+          <p class="eyebrow"><span></span><b data-member-role>Student</b></p>
+          <h1 data-member-name>Student Name</h1>
+        </div>
+        <div class="portfolio-profile" data-member-profile>
+          <div class="profile-ring"></div>
+          <div class="profile-monogram" data-member-initial>A</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-content"><a class="footer-brand" href="../index.html">Portfolio<i>.</i></a><p>Five students, one creative journey.</p><p>&copy; <span id="footer-year"></span> Student Portfolio</p></div></footer>
+  <script defer src="../js/core/utils.js"></script>
+  <script defer src="../js/components/navbar.js"></script>
+  <script defer src="../js/core/main.js"></script>
+  <script defer src="../js/pages/portfolio.js"></script>
+</body>
+</html>

@@ -1,10 +1,9 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Contact — Project Web</title>
-
+  <title>Contact — Student Portfolio</title>
   <link rel="stylesheet" href="../css/base/reset.css" />
   <link rel="stylesheet" href="../css/base/variables.css" />
   <link rel="stylesheet" href="../css/base/global.css" />
@@ -15,49 +14,104 @@
 </head>
 <body>
   <header class="site-header">
-    <nav class="navbar container" aria-label="Navigasi utama">
-      <a class="navbar-brand" href="../index.html">ProjectWeb</a>
-      <button class="navbar-toggle" type="button" data-navbar-toggle aria-expanded="false" aria-label="Buka menu">
-        Menu
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="navbar-brand" href="../index.html"><span>Portfolio</span><i>.</i></a>
+      <button class="navbar-toggle" type="button" data-navbar-toggle aria-expanded="false" aria-label="Open menu">
+        <span></span><span></span>
       </button>
       <ul class="navbar-menu" data-navbar-menu>
         <li><a class="navbar-link" href="../index.html">Home</a></li>
-        <li><a class="navbar-link" href="about.html">About</a></li>
-        <li><a class="navbar-link" href="catalog.html">Catalog</a></li>
-        <li><a class="navbar-link" href="gallery.html">Gallery</a></li>
+        <li><a class="navbar-link" href="about.html">Students</a></li>
         <li><a class="navbar-link is-active" href="contact.html">Contact</a></li>
       </ul>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Enable dark mode">
+        <span data-theme-icon>☾</span>
+      </button>
     </nav>
   </header>
 
   <main>
-    <section class="section">
+    <section class="section contact-page">
       <div class="container">
-        <h1 class="section-title">Hubungi Kami</h1>
-        <p class="section-subtitle">Halaman ini dikelola oleh Anggota 5.</p>
-        <form id="contact-form" class="contact-form">
-          <label class="contact-field">
-            <span>Nama</span>
-            <input class="contact-input" type="text" name="name" required />
-          </label>
-          <label class="contact-field">
-            <span>Email</span>
-            <input class="contact-input" type="email" name="email" required />
-          </label>
-          <label class="contact-field">
-            <span>Pesan</span>
-            <textarea class="contact-input" name="message" rows="4" required></textarea>
-          </label>
-          <button class="btn btn-primary" type="submit">Kirim Pesan</button>
-        </form>
+        <div class="contact-layout">
+          <div class="contact-copy">
+            <p class="eyebrow"><span></span> Contact us</p>
+            <h1 class="section-title">Have a project<br />or an idea?</h1>
+            <p>Share your thoughts, questions, or collaboration proposal. We would be happy to discuss them.</p>
+            <div class="contact-details">
+              <div>
+                <span>Email</span>
+                <a href="mailto:robycahyo@gmail.com">robycahyo@gmail.com</a>
+              </div>
+              <div>
+                <span>Location</span>
+                <p>Indonesia</p>
+              </div>
+            </div>
+          </div>
+
+          <form id="contact-form" class="contact-form" novalidate>
+            <div class="form-row">
+              <label class="contact-field">
+                <span>Name</span>
+                <input class="contact-input" type="text" name="name" placeholder="Full name" autocomplete="name" />
+                <small class="field-error" data-error-for="name"></small>
+              </label>
+              <label class="contact-field">
+                <span>Email</span>
+                <input class="contact-input" type="email" name="email" placeholder="name@email.com" autocomplete="email" />
+                <small class="field-error" data-error-for="email"></small>
+              </label>
+            </div>
+            <label class="contact-field">
+              <span>Topic</span>
+              <select class="contact-input" name="service">
+                <option value="">Choose a topic</option>
+                <option>Design</option>
+                <option>Web Development</option>
+                <option>Collaboration</option>
+                <option>Other</option>
+              </select>
+            </label>
+            <label class="contact-field">
+              <span>Message</span>
+              <textarea class="contact-input" name="message" rows="5" placeholder="Tell us about your idea..."></textarea>
+              <small class="field-error" data-error-for="message"></small>
+            </label>
+            <button class="btn btn-primary" type="submit">Send message <span>↗</span></button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <div class="faq-section">
+          <div>
+            <p class="eyebrow"><span></span> FAQ</p>
+            <h2>Common questions.</h2>
+          </div>
+          <div class="faq-list">
+            <details>
+              <summary>Are you available for projects?<span>+</span></summary>
+              <p>We are open to student, academic, and personal collaboration projects.</p>
+            </details>
+            <details>
+              <summary>Can we work remotely?<span>+</span></summary>
+              <p>Yes. Remote collaboration is possible through online meetings and shared project tools.</p>
+            </details>
+            <details>
+              <summary>How do we start?<span>+</span></summary>
+              <p>Send your idea using the form above. We will respond as soon as possible.</p>
+            </details>
+          </div>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-content">
-      <p>&copy; <span id="footer-year"></span> ProjectWeb Tim.</p>
-      <p>Dibuat dengan HTML, CSS &amp; JS</p>
+      <a class="footer-brand" href="../index.html">Portfolio<i>.</i></a>
+      <p>Five students, one creative journey.</p>
+      <p>&copy; <span id="footer-year"></span> Student Portfolio</p>
     </div>
   </footer>
 
