@@ -3,14 +3,13 @@
 
    Daftar isi
    1. Font & variabel halaman
-   2. Animasi bersama (muncul saat di-scroll)
-   3. Hero
-   4. About Me
-   5. Skills
-   6. Projects (slider + popup)
-   7. Education & Organizations
-   8. Responsive: tablet (<= 900px) dan HP (<= 600px)
-   9. Aksesibilitas: animasi dimatikan (prefers-reduced-motion)
+   2. Hero
+   3. About Me
+   4. Skills
+   5. Projects (slider + popup)
+   6. Education & Organizations
+   7. Responsive: tablet (<= 900px) dan HP (<= 600px)
+   8. Aksesibilitas: animasi dimatikan (prefers-reduced-motion)
 
    Semua class khusus halaman ini berawalan portfolio-, about-, skill-,
    project-, edu-, atau hero-, supaya tidak bentrok dengan halaman lain.
@@ -48,35 +47,10 @@ html { scroll-behavior: smooth; }
 
 
 /* ==========================================================================
-   2. ANIMASI BERSAMA: muncul saat di-scroll
-   Class .reveal-ready dipasang JS. Tanpa JS, elemen tetap terlihat normal.
+   2. HERO
    ========================================================================== */
 
-.reveal-ready .reveal {
-  opacity: 0;
-  transform: translateY(24px);
-  transition: opacity .6s ease, transform .6s ease;
-}
-
-.reveal-ready .reveal.is-visible {
-  opacity: 1;
-  transform: none;
-}
-
-/* Chip skill menyusul satu per satu; --i (nomor urut) diisi JS */
-.reveal-ready .reveal .skill-chip {
-  opacity: 0;
-  transition: opacity .4s ease calc(var(--i) * 80ms + 200ms), transform .2s ease, border-color .2s ease;
-}
-
-.reveal-ready .reveal.is-visible .skill-chip { opacity: 1; }
-
-
-/* ==========================================================================
-   3. HERO
-   ========================================================================== */
-
-/* ----- 3.1 Kerangka ----- */
+/* ----- 2.1 Kerangka ----- */
 .portfolio-hero {
   position: relative;
   overflow: hidden;
@@ -115,9 +89,9 @@ html { scroll-behavior: smooth; }
   color: var(--color-text-muted);
 }
 
-/* ----- 3.2 Foto latar ----- */
+/* ----- 2.2 Foto latar ----- */
 
-/* Foto memenuhi seluruh hero; overflow: hidden menjaga foto tetap di dalam saat di-zoom */
+/* Foto memenuhi seluruh hero */
 .portfolio-profile {
   position: absolute;
   inset: 0;
@@ -125,12 +99,10 @@ html { scroll-behavior: smooth; }
   overflow: hidden;
 }
 
-/* Wadah foto: efek zoom saat scroll (diatur JS) berpusat di dekat posisi orang */
+/* Wadah foto (tempat gradasi di atas foto ditempelkan) */
 .portfolio-photo {
   position: relative;
   height: 100%;
-  transform-origin: 75% 60%;
-  will-change: transform;
 }
 
 /* object-fit: cover mengisi area tanpa gepeng; object-position menjaga wajah tetap terlihat */
@@ -158,7 +130,7 @@ html { scroll-behavior: smooth; }
   );
 }
 
-/* ----- 3.3 Teks ----- */
+/* ----- 2.3 Teks ----- */
 .portfolio-greeting {
   margin-bottom: .5rem;
   font-size: 1.1rem;
@@ -221,56 +193,8 @@ html { scroll-behavior: smooth; }
 
 .portfolio-actions .btn:hover span { transform: translateY(3px); }
 
-/* ----- 3.4 Efek mengetik (nama dan sapaan) ----- */
-/* Teks disembunyikan dulu; JS memunculkannya saat efek mulai.
-   Animasi cadangan menampilkan teks setelah 2 detik kalau JS gagal jalan. */
-[data-typing] {
-  opacity: 0;
-  animation: typing-fallback 0s 2s forwards;
-}
-
-[data-typing].is-ready { opacity: 1; }
-
-@keyframes typing-fallback { to { opacity: 1; } }
-
-/* Teks yang belum diketik tetap ada (transparan) supaya tata letak tidak bergeser */
-.typed-rest { color: transparent; }
-
-/* Kursor berkedip di ujung teks yang sedang diketik */
-.is-typing .typed-visible::after {
-  content: "";
-  display: inline-block;
-  width: 2px;
-  height: 1em;
-  margin-left: 2px;
-  background: currentColor;
-  vertical-align: -.1em;
-  animation: caret-blink 1s steps(1) infinite;
-}
-
-@keyframes caret-blink { 50% { opacity: 0; } }
-
-/* ----- 3.5 Teks lain muncul bergantian setelah mengetik selesai ----- */
-/* Nomor urut --d diisi JS; delay = urutan x 120ms.
-   Animasi cadangan menampilkan semuanya setelah 6 detik kalau JS gagal jalan. */
-.hero-reveal {
-  opacity: 0;
-  transform: translateY(18px);
-  transition: opacity .7s ease, transform .7s ease;
-  transition-delay: calc(var(--d, 0) * 120ms);
-  animation: hero-fallback 0s 6s forwards;
-}
-
-.hero-reveal.is-in {
-  opacity: 1;
-  transform: none;
-}
-
-@keyframes hero-fallback { to { opacity: 1; transform: none; } }
-
-
 /* ==========================================================================
-   4. ABOUT ME  (empat blok teks, tanpa kotak)
+   3. ABOUT ME  (empat blok teks, tanpa kotak)
    ========================================================================== */
 
 .portfolio-about { padding: 4rem 0 0; }
@@ -304,13 +228,6 @@ html { scroll-behavior: smooth; }
 .about-list li { margin-bottom: .4rem; }
 .about-list strong { color: var(--color-text); }
 
-/* Ikon sosial */
-.about-socials {
-  display: flex;
-  gap: .75rem;
-  margin-top: 1.25rem;
-}
-
 .about-social {
   display: grid;
   place-items: center;
@@ -318,20 +235,18 @@ html { scroll-behavior: smooth; }
   height: 2.75rem;
   border: 1px solid var(--color-border);
   border-radius: 50%;
-  transition: transform .2s ease, border-color .2s ease, color .2s ease;
 }
 
 .about-social svg { width: 1.25rem; height: 1.25rem; }
 
 .about-social:hover {
-  transform: translateY(-3px);
   border-color: var(--portfolio-accent);
   color: var(--portfolio-accent);
 }
 
 
 /* ==========================================================================
-   5. SKILLS & PROJECTS  (satu section: .portfolio-work)
+   4. SKILLS & PROJECTS  (satu section: .portfolio-work)
    ========================================================================== */
 
 .portfolio-work { padding: 4rem 0; }
@@ -427,10 +342,10 @@ html { scroll-behavior: smooth; }
 
 
 /* ==========================================================================
-   6. PROJECTS: SLIDER + POPUP
+   5. PROJECTS: SLIDER + POPUP
    ========================================================================== */
 
-/* ----- 6.1 Slider ----- */
+/* ----- 5.1 Slider ----- */
 .project-slider {
   --card-w: min(380px, 80vw);
   position: relative;
@@ -536,7 +451,7 @@ html { scroll-behavior: smooth; }
   border-radius: 4px;
 }
 
-/* ----- 6.2 Panah dan titik navigasi ----- */
+/* ----- 5.2 Panah dan titik navigasi ----- */
 .project-arrow {
   position: absolute;
   top: 40%;
@@ -581,7 +496,7 @@ html { scroll-behavior: smooth; }
   transform: scale(1.4);
 }
 
-/* ----- 6.3 Popup detail (<dialog>) ----- */
+/* ----- 5.3 Popup detail (<dialog>) ----- */
 .project-modal {
   /* reset global menghapus margin bawaan <dialog>, jadi dipusatkan lagi dengan margin: auto */
   margin: auto;
@@ -608,9 +523,6 @@ html { scroll-behavior: smooth; }
   to   { opacity: 1; transform: none; }
 }
 
-/* Halaman di belakang popup tidak ikut ter-scroll */
-html:has(.project-modal[open]) { overflow: hidden; }
-
 .project-modal-body { padding: 1.75rem 2rem 2rem; }
 
 .project-modal-body h3 { font-size: 1.6rem; }
@@ -621,33 +533,9 @@ html:has(.project-modal[open]) { overflow: hidden; }
   line-height: 1.7;
 }
 
-/* Tombol link disembunyikan JS bila kartu tidak punya data-link.
-   Selector ini sengaja lebih spesifik daripada .btn agar atribut hidden menang. */
-.project-modal-link { margin-top: 1.5rem; }
-.project-modal-link[hidden] { display: none; }
-
-.project-modal-x {
-  position: absolute;
-  top: .75rem;
-  right: .75rem;
-  z-index: 1;
-  width: 2.25rem;
-  height: 2.25rem;
-  border: 0;
-  border-radius: 50%;
-  background: rgba(0, 0, 0, .6);
-  color: #fff;
-  font-size: 1.4rem;
-  line-height: 1;
-  cursor: pointer;
-  transition: background .2s ease;
-}
-
-.project-modal-x:hover { background: rgba(0, 0, 0, .85); }
-
 
 /* ==========================================================================
-   7. EDUCATION & ORGANIZATIONS
+   6. EDUCATION & ORGANIZATIONS
    ========================================================================== */
 
 .portfolio-education {
@@ -706,7 +594,7 @@ a.edu-item:focus-visible {
 
 
 /* ==========================================================================
-   8. RESPONSIVE
+   7. RESPONSIVE
    ========================================================================== */
 
 /* Tablet: satu kolom; teks lebih dekat ke foto, jadi lapisan gelap dibuat lebih pekat */
@@ -770,17 +658,10 @@ a.edu-item:focus-visible {
 
 
 /* ==========================================================================
-   9. AKSESIBILITAS: pengguna yang mematikan animasi di perangkatnya
+   8. AKSESIBILITAS: pengguna yang mematikan animasi di perangkatnya
    ========================================================================== */
 
 @media (prefers-reduced-motion: reduce) {
-  .reveal-ready .reveal,
-  .reveal-ready .reveal .skill-chip {
-    opacity: 1;
-    transform: none;
-    transition: none;
-  }
-
-  .hero-reveal { transition: none; transform: none; }
+  .hero-reveal { animation: none; }
   .project-modal[open] { animation: none; }
 }
