@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dilan — Student Portfolio</title>
+  <link rel="stylesheet" href="../../css/base/reset.css" />
+  <link rel="stylesheet" href="../../css/base/variables.css" />
+  <link rel="stylesheet" href="../../css/base/global.css" />
+  <link rel="stylesheet" href="../../css/components/navbar.css" />
+  <link rel="stylesheet" href="../../css/components/footer.css" />
+  <link rel="stylesheet" href="../../css/components/button.css" />
+  <link rel="stylesheet" href="../../css/pages/dilan/style.css" />
+</head>
+<body>
+  <!-- Navbar (komponen bersama; jangan diubah tanpa koordinasi) -->
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="navbar-brand" href="../../index.html"><span>Portfolio</span><i>.</i></a>
+      <button class="navbar-toggle" type="button" data-navbar-toggle aria-expanded="false" aria-label="Open menu"><span></span><span></span></button>
+      <ul class="navbar-menu" data-navbar-menu>
+        <li><a class="navbar-link" href="../../index.html">Home</a></li>
+        <li><a class="navbar-link is-active" href="../about.html">Students</a></li>
+        <li><a class="navbar-link" href="../contact.html">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Enable dark mode"><span data-theme-icon>☾</span></button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== Hero: foto latar, teks perkenalan, tombol ===== -->
+    <section class="portfolio-hero">
+      <!-- Tombol kembali. Ditaruh sebelum foto supaya di HP tampil di atas foto -->
+      <div class="container portfolio-hero-top">
+        <a class="portfolio-back-link" href="../about.html">← Back to students</a>
+      </div>
+
+      <!-- Foto latar: di luar .container supaya memenuhi lebar hero -->
+      <div class="portfolio-profile">
+        <div class="portfolio-photo">
+          <img
+            class="portfolio-photo-img"
+            src="../../assets/images/dilan/dilan-hero.webp"
+            alt="Dilan standing in front of snow-covered bushes"
+            width="1344"
+            height="756"
+            fetchpriority="high"
+          >
+        </div>
+      </div>
+
+      <!-- Teks hero. data-typing = diketik JS; hero-reveal = muncul bergantian setelahnya -->
+      <div class="container portfolio-hero-main">
+        <div class="portfolio-hero-grid">
+          <div class="portfolio-copy">
+            <p class="portfolio-greeting" data-typing>Hello Everyone</p>
+            <h1 data-typing>Dilan Fajar Rafael</h1>
+            <p class="portfolio-role hero-reveal">IT Student <span class="portfolio-role-sep" aria-hidden="true">|</span> <span class="portfolio-school">Universitas Esa Unggul, Jakarta</span></p>
+            <ul class="portfolio-meta">
+              <li class="hero-reveal">Double degree program: Nanjing Xiaozhuang University, China</li>
+              <li class="hero-reveal">Expected Grad: 2027</li>
+            </ul>
+            <p class="portfolio-bio hero-reveal">Welcome to my corner of the web. Here, I share the projects, experiments, and coursework that shape my journey as an Informatics student across Jakarta and Nanjing.</p>
+            <div class="portfolio-actions hero-reveal">
+              <a class="btn btn-primary" href="#projects">Explore Projects <span aria-hidden="true">↓</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== About Me ===== -->
+    <section class="portfolio-about" id="about" aria-label="About me">
+      <div class="container">
+        <h2>About Me</h2>
+        <div class="about-grid">
+          <article class="about-block reveal">
+            <h3 class="about-title">Informatics Student &amp; Aspiring Web Developer</h3>
+            <p>I am an undergraduate Informatics Engineering student pursuing a 2+2 double degree program between Universitas Esa Unggul (Jakarta) and Nanjing Xiaozhuang University (China). Currently based in Nanjing, I focus on building clean, functional web applications while deepening my foundations in databases and network security.</p>
+          </article>
+
+          <article class="about-block reveal">
+            <h3 class="about-title">Focus &amp; Core Tech Stack</h3>
+            <p>I enjoy turning ideas into working systems—from structuring relational databases to crafting responsive interfaces. My current toolkit includes:</p>
+            <ul class="about-list">
+              <li><strong>Web Development:</strong> HTML, CSS, JavaScript, PHP (Laravel).</li>
+              <li><strong>Database &amp; Data:</strong> MySQL, data modeling, and ETL basics (Apache Hop).</li>
+              <li><strong>Programming:</strong> Java, Python, and C++ fundamentals.</li>
+              <li><strong>Tools &amp; Workflow:</strong> Git, GitHub, and Google Apps Script.</li>
+            </ul>
+          </article>
+
+          <article class="about-block reveal">
+            <h3 class="about-title">Campus Leadership &amp; Key Contributions</h3>
+            <p>Beyond coursework, I have been actively involved in student leadership and technical events. I previously served as Chairperson of HIMASTIKA at Universitas Esa Unggul (2025–2026) and led major faculty initiatives, including Fasday (Fasilkom Day) and a hybrid cybersecurity workshop with ID-Networkers. Currently, I contribute to the Event &amp; Program division of IMIK NJ (IMIX) in Nanjing. On the technical side, I built a QR-code attendance system for the FASILKOM Yudisium ceremony and collaborated on projects like JakartaStay and a retail Data Warehouse pipeline.</p>
+          </article>
+
+          <article class="about-block reveal">
+            <h3 class="about-title">Let's Connect</h3>
+            <p>I am always open to collaborating on web projects, exchanging ideas on tech, or connecting with fellow developers and students. Feel free to reach out through the channels below.</p>
+            <!-- TODO: ganti USERNAME dan EMAIL dengan akun asli -->
+            <div class="about-socials">
+              <a class="about-social" href="https://github.com/dilan495" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
+              <a class="about-social" href="https://www.linkedin.com/in/dilan-fajar-767810304" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 128 128" fill="currentColor" aria-hidden="true"><path d="M116 3H12a8.91 8.91 0 00-9 8.8v104.42a8.91 8.91 0 009 8.78h104a8.93 8.93 0 009-8.81V11.77A8.93 8.93 0 00116 3zM39.17 107H21.06V48.73h18.11zm-9-66.21a10.5 10.5 0 1110.49-10.5 10.5 10.5 0 01-10.54 10.48zM107 107H88.89V78.65c0-6.75-.12-15.44-9.41-15.44s-10.87 7.36-10.87 15V107H50.53V48.73h17.36v8h.24c2.42-4.58 8.32-9.41 17.13-9.41C103.6 47.28 107 59.35 107 75z"/></svg></a>
+              <a class="about-social" href="https://mail.google.com/mail/?view=cm&to=dilanfajar06@gmail.com" target="_blank" rel="noopener" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Skills & Projects ===== -->
+    <section class="portfolio-work">
+      <div class="container">
+        <h2>Skills</h2>
+        <p class="skills-intro">Technologies I work with and am currently learning.</p>
+        <div class="skills-groups">
+          <article class="skill-group reveal">
+            <header class="skill-group-head">
+              <span class="skill-group-icon" aria-hidden="true">&lt;/&gt;</span>
+              <div><h3>Web</h3><p class="skill-desc">Building responsive, interactive user interfaces</p><p class="skill-count">0 skills</p></div>
+            </header>
+            <ul class="skill-list">
+              <li class="skill-chip is-learning"><img src="../../assets/icons/skills/html5.svg" alt="" width="20" height="20"><span>HTML</span><span class="skill-tag">learning</span></li>
+              <li class="skill-chip is-learning"><img src="../../assets/icons/skills/css3.svg" alt="" width="20" height="20"><span>CSS</span><span class="skill-tag">learning</span></li>
+              <li class="skill-chip is-learning"><img src="../../assets/icons/skills/javascript.svg" alt="" width="20" height="20"><span>JavaScript</span><span class="skill-tag">learning</span></li>
+            </ul>
+          </article>
+          <article class="skill-group reveal">
+            <header class="skill-group-head">
+              <span class="skill-group-icon" aria-hidden="true">DB</span>
+              <div><h3>Database &amp; Tools</h3><p class="skill-desc">Data storage, queries &amp; version control</p><p class="skill-count">0 skills</p></div>
+            </header>
+            <ul class="skill-list">
+              <li class="skill-chip"><img src="../../assets/icons/skills/mysql.svg" alt="" width="20" height="20"><span>MySQL</span></li>
+              <li class="skill-chip"><img src="../../assets/icons/skills/git.svg" alt="" width="20" height="20"><span>Git &amp; GitHub</span></li>
+            </ul>
+          </article>
+          <article class="skill-group reveal">
+            <header class="skill-group-head">
+              <span class="skill-group-icon" aria-hidden="true">{ }</span>
+              <div><h3>Programming</h3><p class="skill-desc">Logic and software foundations</p><p class="skill-count">0 skills</p></div>
+            </header>
+            <ul class="skill-list">
+              <li class="skill-chip is-learning"><img src="../../assets/icons/skills/java.svg" alt="" width="20" height="20"><span>Java</span><span class="skill-tag">learning</span></li>
+              <li class="skill-chip is-learning"><img src="../../assets/icons/skills/python.svg" alt="" width="20" height="20"><span>Python</span><span class="skill-tag">learning</span></li>
+            </ul>
+          </article>
+        </div>
+
+        <h2 id="projects">Projects</h2>
+        <!-- Slider project. Opsional per kartu: data-details (teks popup) dan data-link (URL GitHub/demo) -->
+        <div class="project-slider" aria-roledescription="carousel" aria-label="Projects">
+          <button class="project-arrow project-arrow--prev" type="button" aria-label="Previous project">‹</button>
+          <div class="project-track" data-project-track tabindex="0">
+            <article class="project-card" data-details="A collaborative hotel and villa booking web application designed for exploring accommodations across Jakarta's key areas. It features an intuitive search interface for location, check-in/check-out dates, and guest count, supported by structured system design and database modeling.">
+              <div class="project-cover project-cover--jakartastay" aria-hidden="true">
+                <img src="../../assets/images/dilan/projects/Project1.png" alt="">
+              </div>
+              <div class="project-body">
+                <h3>JakartaStay</h3>
+                <p>A web-based hotel booking platform designed to help users discover and reserve stays across Jakarta.</p>
+                <ul class="project-tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>PHP</li><li>MySQL</li></ul>
+                <button class="project-more" type="button">View details <span aria-hidden="true">→</span></button>
+              </div>
+            </article>
+            <article class="project-card" data-details="A final Data Warehouse project focused on designing and implementing the dw_retail_sales analytical database using a star schema model. Raw retail transaction data is extracted, transformed, and loaded into fact and dimension tables through automated ETL pipelines built with Apache Hop and stored in MySQL, enabling cleaner reporting and historical sales analysis.">
+              <div class="project-cover project-cover--warehouse" aria-hidden="true">
+                <img src="../../assets/images/dilan/projects/database.jpeg" alt="">
+              </div>
+              <div class="project-body">
+                <h3>Retail Data Warehouse</h3>
+                <p>A retail sales data warehouse built with a star schema and ETL pipelines to support structured sales analysis.</p>
+                <ul class="project-tags"><li>MySQL</li><li>Apache Hop</li><li>ETL</li></ul>
+                <button class="project-more" type="button">View details <span aria-hidden="true">→</span></button>
+              </div>
+            </article>
+            <article class="project-card" data-details="A web-based event management and attendance system built for the FASILKOM Yudisium ceremony, hosted on Railway. It integrates spreadsheet-based automation (Google Sheets & Apps Script) to automatically send QR codes to participants after payment validation, alongside an admin dashboard for participant management, 322-seat auditorium plotting, QR check-in scanning, scan logs, and CSV exports.">
+              <div class="project-cover project-cover--eventcheck" aria-hidden="true">
+                <img src="../../assets/images/dilan/projects/absensi.jpeg" alt="">
+              </div>
+              <div class="project-body">
+                <h3>Event Check</h3>
+                <p>A web-based admin panel built for managing graduation ceremony participants, QR check-in, seat plotting, and payment validation.</p>
+                <ul class="project-tags"><li>Google Sheets</li><li>Apps Script</li><li>Railway</li></ul>
+                <button class="project-more" type="button">View details <span aria-hidden="true">→</span></button>
+              </div>
+            </article>
+            <article class="project-card" data-details="A cozy 2D pixel-art game prototype developed in GDevelop as a creative exploration outside web and database projects. The scene features an interactive mascot, NPC interactions, room objects, and integrated background music, focusing on basic game logic, event triggers, and retro visual storytelling.">
+              <div class="project-cover project-cover--pixelgame" aria-hidden="true">
+                <img src="../../assets/images/dilan/projects/2 pixels.png" alt="">
+              </div>
+              <div class="project-body">
+                <h3>2D Pixel-Art Game</h3>
+                <p>An interactive 2D pixel-art room prototype built in GDevelop featuring a mascot, NPCs, clickable objects, and background music.</p>
+                <ul class="project-tags"><li>GDevelop</li><li>Pixel Art</li></ul>
+                <button class="project-more" type="button">View details <span aria-hidden="true">→</span></button>
+              </div>
+            </article>
+          </div>
+          <button class="project-arrow project-arrow--next" type="button" aria-label="Next project">›</button>
+          <div class="project-dots" data-project-dots></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Education & Organizations ===== -->
+    <section class="portfolio-education" id="education">
+      <div class="container">
+        <h2>Education &amp; Organizations</h2>
+        <p class="edu-intro">Campuses and communities I have studied and worked with.</p>
+        <ul class="edu-logos reveal">
+          <li><a class="edu-item" href="https://www.esaunggul.ac.id" target="_blank" rel="noopener" aria-label="Universitas Esa Unggul website (opens in a new tab)"><img src="../../assets/images/dilan/logo/esaunggul.png" alt="" width="120" height="120"><span>Universitas Esa Unggul</span></a></li>
+          <li><a class="edu-item" href="https://www.njxzc.edu.cn" target="_blank" rel="noopener" aria-label="Nanjing Xiaozhuang University website (opens in a new tab)"><img src="../../assets/images/dilan/logo/nanjingxiaozhuang.jpg" alt="" width="120" height="120"><span>Nanjing Xiaozhuang University</span></a></li>
+          <li><a class="edu-item" href="https://www.instagram.com/himastika_ueu/" target="_blank" rel="noopener" aria-label="HIMASTIKA on Instagram (opens in a new tab)"><img src="../../assets/images/dilan/logo/Logo Himastika.jpeg" alt="" width="120" height="120"><span>HIMASTIKA</span></a></li>
+          <li><a class="edu-item" href="https://www.instagram.com/rochi_ueu/" target="_blank" rel="noopener" aria-label="Rochi on Instagram (opens in a new tab)"><img src="../../assets/images/dilan/logo/rochi.jpeg" alt="" width="120" height="120"><span>Rochi</span></a></li>
+          <li><a class="edu-item" href="https://www.instagram.com/imix.nj/" target="_blank" rel="noopener" aria-label="IMIX on Instagram (opens in a new tab)"><img src="../../assets/images/dilan/logo/logo imix.jpeg" alt="" width="120" height="120"><span>IMIX</span></a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- Popup detail project (isinya diisi JS dari kartu yang diklik).
+       <dialog> bawaan browser: Esc, fokus keyboard, dan backdrop sudah ditangani -->
+  <dialog class="project-modal" data-project-modal aria-labelledby="project-modal-title">
+    <button class="project-modal-x" type="button" data-modal-close aria-label="Close">×</button>
+    <div data-modal-cover></div>
+    <div class="project-modal-body">
+      <h3 id="project-modal-title" data-modal-title></h3>
+      <p data-modal-text></p>
+      <ul class="project-tags" data-modal-tags></ul>
+      <a class="btn btn-primary project-modal-link" data-modal-link target="_blank" rel="noopener" hidden>View project <span aria-hidden="true">↗</span></a>
+    </div>
+  </dialog>
+
+  <!-- Footer + script: urutan script jangan diubah (utils dulu, halaman terakhir) -->
+  <footer class="site-footer"><div class="container footer-content"><a class="footer-brand" href="../../index.html">Portfolio<i>.</i></a><p>Five students, one creative journey.</p><p>&copy; <span id="footer-year"></span> Student Portfolio</p></div></footer>
+  <script defer src="../../js/core/utils.js"></script>
+  <script defer src="../../js/components/navbar.js"></script>
+  <script defer src="../../js/core/main.js"></script>
+  <script defer src="../../js/pages/dilan/portofolio.js"></script>
+</body>
+</html>
