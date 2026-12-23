@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Student Portfolio — Five Creators</title>
+  <meta name="description" content="A collection of projects, experiments, and learning by Ades, Michael, Roby, Yohanes, and Dilan." />
+  <title>Student Portfolio — Projects and Process</title>
   <link rel="stylesheet" href="css/base/reset.css" />
   <link rel="stylesheet" href="css/base/variables.css" />
   <link rel="stylesheet" href="css/base/global.css" />
@@ -18,7 +19,7 @@
       <a class="navbar-brand" href="index.html"><span>Portfolio</span><i>.</i></a>
       <button class="navbar-toggle" type="button" data-navbar-toggle aria-expanded="false" aria-label="Open menu"><span></span><span></span></button>
       <ul class="navbar-menu" data-navbar-menu>
-        <li><a class="navbar-link is-active" href="index.html">Home</a></li>
+        <li><a class="navbar-link is-active" href="index.html" aria-current="page">Home</a></li>
         <li><a class="navbar-link" href="pages/about.html">Students</a></li>
         <li><a class="navbar-link" href="pages/contact.html">Contact</a></li>
       </ul>
@@ -27,45 +28,49 @@
   </header>
 
   <main>
-    <section class="home-hero">
+    <section class="home-hero" aria-labelledby="home-title">
       <div class="container home-hero-grid">
         <div class="home-hero-copy">
-          <p class="eyebrow"><span></span> Student portfolio</p>
-          <h1>We create,<br /><em>learn,</em><br />and grow.</h1>
-          <p class="hero-lead">A collection of work, ideas, and experiences by five students exploring design, technology, and creative problem-solving.</p>
+          <p class="eyebrow"><span></span> A shared portfolio</p>
+          <h1 id="home-title">Learning by<br /><em>making</em><br />things.</h1>
+          <p class="hero-lead">A place for our projects, experiments, and things we're learning. Everyone brings their own interests and approach, so the work is a little different from one person to the next.</p>
           <div class="home-hero-actions">
-            <a class="btn btn-primary" href="pages/gallery.html">View projects <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-primary" href="pages/gallery.html">See our work <span aria-hidden="true">↗</span></a>
             <a class="text-link" href="pages/about.html">Meet the students <span aria-hidden="true">→</span></a>
           </div>
         </div>
-        <div class="hero-art" aria-label="Five student portfolios">
-          <div class="hero-art-ring"></div>
-          <div class="hero-art-card card-one"><span>01</span><strong>Explore</strong></div>
-          <div class="hero-art-card card-two"><span>02</span><strong>Create</strong></div>
-          <div class="hero-art-card card-three"><span>03</span><strong>Grow</strong></div>
-          <div class="hero-art-center">5</div>
+        <div class="hero-roster" aria-label="The five students behind this portfolio">
+          <p class="hero-roster-label">Made by</p>
+          <ol>
+            <li><span>01</span> Ades</li>
+            <li><span>02</span> Michael</li>
+            <li><span>03</span> Roby</li>
+            <li><span>04</span> Yohanes</li>
+            <li><span>05</span> Dilan</li>
+          </ol>
+          <p class="hero-roster-note">Five students, each with their own interests and work.</p>
         </div>
       </div>
     </section>
 
-    <section class="team-preview section">
+    <section class="team-preview section" aria-labelledby="team-title">
       <div class="container">
         <div class="section-heading">
-          <div><p class="eyebrow"><span></span> Meet the students</p><h2 class="section-title">The people behind the work.</h2></div>
-          <a class="text-link" href="pages/about.html">View all profiles <span aria-hidden="true">→</span></a>
+          <div><p class="eyebrow"><span></span> The students</p><h2 class="section-title" id="team-title">Meet the people behind the work.</h2></div>
+          <a class="text-link" href="pages/about.html">Meet everyone <span aria-hidden="true">→</span></a>
         </div>
         <div class="team-grid">
-          <a class="team-card team-card-orange" href="pages/portfolio.html?member=ades" aria-label="Open Ades' portfolio"><div class="team-portrait"><span class="portrait-head"></span><span class="portrait-body"></span><b>A</b></div><div class="team-card-info"><div><h3>Ades</h3><p>Student</p></div><span class="round-arrow">↗</span></div></a>
-          <a class="team-card team-card-blue" href="pages/portfolio.html?member=michael" aria-label="Open Michael's portfolio"><div class="team-portrait"><span class="portrait-head"></span><span class="portrait-body"></span><b>M</b></div><div class="team-card-info"><div><h3>Michael</h3><p>Student</p></div><span class="round-arrow">↗</span></div></a>
-          <a class="team-card team-card-green" href="pages/portfolio.html?member=roby" aria-label="Open Roby's portfolio"><div class="team-portrait"><span class="portrait-head"></span><span class="portrait-body"></span><b>R</b></div><div class="team-card-info"><div><h3>Roby</h3><p>Student</p></div><span class="round-arrow">↗</span></div></a>
-          <a class="team-card team-card-pink" href="pages/portfolio.html?member=yohanes" aria-label="Open Yohanes' portfolio"><div class="team-portrait"><span class="portrait-head"></span><span class="portrait-body"></span><b>Y</b></div><div class="team-card-info"><div><h3>Yohanes</h3><p>Student</p></div><span class="round-arrow">↗</span></div></a>
-          <a class="team-card team-card-yellow" href="pages/portfolio.html?member=dilan" aria-label="Open Dilan's portfolio"><div class="team-portrait"><span class="portrait-head"></span><span class="portrait-body"></span><b>D</b></div><div class="team-card-info"><div><h3>Dilan</h3><p>Student</p></div><span class="round-arrow">↗</span></div></a>
+          <a class="team-card" href="pages/portfolio.html?member=ades"><span class="team-card-number">01</span><span class="team-card-name">Ades</span><span class="round-arrow" aria-hidden="true">↗</span></a>
+          <a class="team-card" href="pages/portfolio.html?member=michael"><span class="team-card-number">02</span><span class="team-card-name">Michael</span><span class="round-arrow" aria-hidden="true">↗</span></a>
+          <a class="team-card" href="pages/portfolio.html?member=roby"><span class="team-card-number">03</span><span class="team-card-name">Roby</span><span class="round-arrow" aria-hidden="true">↗</span></a>
+          <a class="team-card" href="pages/portfolio.html?member=yohanes"><span class="team-card-number">04</span><span class="team-card-name">Yohanes</span><span class="round-arrow" aria-hidden="true">↗</span></a>
+          <a class="team-card" href="./pages/dilan/portofolio.html"><span class="team-card-number">05</span><span class="team-card-name">Dilan</span><span class="round-arrow" aria-hidden="true">↗</span></a>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer"><div class="container footer-content"><a class="footer-brand" href="index.html">Portfolio<i>.</i></a><p>Five students, one creative journey.</p><p>&copy; <span id="footer-year"></span> Student Portfolio</p></div></footer>
+  <footer class="site-footer"><div class="container footer-content"><a class="footer-brand" href="index.html">Portfolio<i>.</i></a><p>Five students, sharing what we're learning and making.</p><p>&copy; <span id="footer-year"></span> Student Portfolio</p></div></footer>
   <script defer src="js/core/utils.js"></script><script defer src="js/components/navbar.js"></script><script defer src="js/core/main.js"></script>
 </body>
 </html>
